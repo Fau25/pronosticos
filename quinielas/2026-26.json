@@ -35,9 +35,9 @@
    "eq_local": "Albacete",
    "eq_visitante": "Las Palmas",
    "prob": [
-    0.422,
-    0.243,
-    0.3351
+    0.4196,
+    0.2436,
+    0.3369
    ],
    "goles_esp": [
     1.48,
@@ -96,15 +96,15 @@
    "eq_local": "Randers FC",
    "eq_visitante": "Leganés",
    "prob": [
-    0.3112,
-    0.249,
-    0.4399
+    0.3246,
+    0.2557,
+    0.4197
    ],
    "liga_local": "den",
    "liga_visitante": "es2",
    "goles_esp": [
-    1.18,
-    1.46
+    1.17,
+    1.37
    ],
    "signo": "2",
    "doble": "12"
@@ -120,13 +120,13 @@
    "eq_local": "Almería",
    "eq_visitante": "Granada",
    "prob": [
-    0.5576,
-    0.2178,
-    0.2246
+    0.5434,
+    0.2191,
+    0.2375
    ],
    "goles_esp": [
-    1.85,
-    1.09
+    1.84,
+    1.14
    ],
    "signo": "1",
    "doble": null
@@ -142,18 +142,18 @@
    "eq_local": "Rayo Vallecano",
    "eq_visitante": "Mallorca",
    "prob": [
-    0.4498,
-    0.2736,
-    0.2766
+    0.4404,
+    0.287,
+    0.2725
    ],
    "liga_local": "laliga",
    "liga_visitante": "es2",
    "goles_esp": [
-    1.28,
-    0.94
+    1.19,
+    0.87
    ],
    "signo": "1",
-   "doble": "12"
+   "doble": "1X"
   },
   {
    "n": 9,
@@ -275,6 +275,6 @@
  ],
  "clave": "2026-26",
  "temporada": 2026,
- "generado": "2026-11-29 04:55",
+ "generado": "2026-11-29 20:25",
  "congelada": false
 }

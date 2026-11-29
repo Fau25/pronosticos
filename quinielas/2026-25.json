@@ -385,7 +385,18 @@
     1.14
    ],
    "signo": "2",
-   "doble": "2X"
+   "doble": "2X",
+   "resultado": {
+    "goles": [
+     0,
+     0
+    ],
+    "signo": "X",
+    "cat": [
+     "0",
+     "0"
+    ]
+   }
   },
   {
    "n": 14,
@@ -454,10 +465,10 @@
  "generado": "2026-11-27 17:57",
  "congelada": true,
  "resumen": {
-  "jugados": 9,
+  "jugados": 10,
   "aciertos": 6,
-  "con_dobles": 6,
-  "pronosticados": 9,
+  "con_dobles": 7,
+  "pronosticados": 10,
   "pleno": null
  }
 }
