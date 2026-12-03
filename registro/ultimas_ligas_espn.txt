@@ -1,13 +1,13 @@
-  [espn] 59 partidos leídos (0 errores)
-  [espn] bundesliga: 46 en la base, 45 jugados, 45 con córners
-  [espn] laliga: 54 en la base, 51 jugados, 51 con córners
-  [espn] ligue1: 46 en la base, 45 jugados, 45 con córners
-  [espn] premier: 60 en la base, 51 jugados, 51 con córners
-  [espn] seriea: 61 en la base, 60 jugados, 60 con córners
-   2026-12-01T20:00 Coventry 2-0 Ipswich · córners 11 · amarillas 2 · tiros 34
-   2026-11-30T20:00 Espanyol 0-0 Getafe · córners 7 · amarillas 5 · tiros 23
-   2026-11-30T19:45 Cagliari 0-1 AC Milan · córners 9 · amarillas 3 · tiros 27
-   2026-11-30T17:30 Lecce 1-2 Atalanta · córners 12 · amarillas 4 · tiros 28
-   2026-11-29T20:00 Real Sociedad 2-4 Sevilla · córners 5 · amarillas 5 · tiros 29
+  [espn] 64 partidos leídos (0 errores)
+  [espn] bundesliga: 52 en la base, 45 jugados, 45 con córners
+  [espn] laliga: 58 en la base, 53 jugados, 53 con córners
+  [espn] ligue1: 51 en la base, 45 jugados, 45 con córners
+  [espn] premier: 67 en la base, 59 jugados, 59 con córners
+  [espn] seriea: 64 en la base, 60 jugados, 60 con córners
+   2026-12-02T20:30 Barcelona 2-1 Atletico Madrid · córners 12 · amarillas 5 · tiros 23
+   2026-12-02T20:15 Bournemouth 0-0 Brighton · córners 8 · amarillas 3 · tiros 28
+   2026-12-02T20:15 Aston Villa 2-1 Everton · córners 15 · amarillas 8 · tiros 28
+   2026-12-02T20:15 Brentford 1-1 Arsenal · córners 6 · amarillas 3 · tiros 30
+   2026-12-02T20:15 Newcastle United 2-1 Manchester United · córners 7 · amarillas 6 · tiros 25
   [espn] equipos sin emparejar: Deportivo
   AVISO: ESPN: equipos sin emparejar con Understat (Deportivo)
