@@ -13,13 +13,13 @@
    "eq_local": "Racing Santander",
    "eq_visitante": "Deportivo La Coruna",
    "prob": [
-    0.549,
-    0.1926,
-    0.2584
+    0.5445,
+    0.1933,
+    0.2622
    ],
    "goles_esp": [
-    2.26,
-    1.52
+    2.25,
+    1.53
    ],
    "signo": "1",
    "doble": null
@@ -35,13 +35,13 @@
    "eq_local": "Rayo Vallecano",
    "eq_visitante": "Levante",
    "prob": [
-    0.5376,
-    0.227,
-    0.2354
+    0.5338,
+    0.2276,
+    0.2385
    ],
    "goles_esp": [
-    1.75,
-    1.07
+    1.74,
+    1.08
    ],
    "signo": "1",
    "doble": null
@@ -57,13 +57,13 @@
    "eq_local": "Villarreal",
    "eq_visitante": "Real Sociedad",
    "prob": [
-    0.5984,
-    0.1786,
-    0.2231
+    0.651,
+    0.1643,
+    0.1847
    ],
    "goles_esp": [
-    2.49,
-    1.5
+    2.68,
+    1.41
    ],
    "signo": "1",
    "doble": null
@@ -79,13 +79,13 @@
    "eq_local": "Barcelona",
    "eq_visitante": "Celta Vigo",
    "prob": [
-    0.8197,
-    0.1096,
-    0.0707
+    0.8044,
+    0.1178,
+    0.0778
    ],
    "goles_esp": [
-    3.12,
-    0.86
+    2.99,
+    0.87
    ],
    "signo": "1",
    "doble": null
@@ -101,13 +101,13 @@
    "eq_local": "Osasuna",
    "eq_visitante": "Elche",
    "prob": [
-    0.4517,
-    0.24,
-    0.3083
+    0.4479,
+    0.2402,
+    0.3119
    ],
    "goles_esp": [
     1.55,
-    1.24
+    1.25
    ],
    "signo": "1",
    "doble": null
@@ -123,13 +123,13 @@
    "eq_local": "Athletic Club",
    "eq_visitante": "Real Madrid",
    "prob": [
-    0.2967,
-    0.2238,
-    0.4795
+    0.2569,
+    0.2151,
+    0.528
    ],
    "goles_esp": [
-    1.34,
-    1.76
+    1.26,
+    1.9
    ],
    "signo": "2",
    "doble": null
@@ -145,15 +145,15 @@
    "eq_local": "Getafe",
    "eq_visitante": "Valencia",
    "prob": [
-    0.3501,
-    0.3022,
-    0.3477
+    0.3471,
+    0.3019,
+    0.351
    ],
    "goles_esp": [
-    0.98,
-    0.97
+    0.97,
+    0.98
    ],
-   "signo": "1",
+   "signo": "2",
    "doble": "12"
   },
   {
@@ -167,13 +167,13 @@
    "eq_local": "Atletico Madrid",
    "eq_visitante": "Real Betis",
    "prob": [
-    0.6111,
-    0.1992,
-    0.1897
+    0.585,
+    0.2061,
+    0.209
    ],
    "goles_esp": [
-    2.07,
-    1.06
+    2.0,
+    1.11
    ],
    "signo": "1",
    "doble": null
@@ -321,30 +321,30 @@
    "eq_local": "Sevilla",
    "eq_visitante": "Malaga",
    "prob": [
-    0.6916,
-    0.1668,
-    0.1416
+    0.688,
+    0.168,
+    0.144
    ],
    "goles_esp": [
-    2.44,
-    1.02
+    2.43,
+    1.03
    ],
    "signo": "1",
    "pleno": {
     "local": "M",
     "visitante": "1",
-    "prob": 0.1622,
+    "prob": 0.1612,
     "cat_local": [
-     0.087,
-     0.213,
-     0.259,
-     0.441
+     0.088,
+     0.214,
+     0.26,
+     0.438
     ],
     "cat_visitante": [
-     0.36,
+     0.357,
      0.368,
-     0.188,
-     0.084
+     0.189,
+     0.086
     ]
    },
    "doble": null
@@ -352,6 +352,6 @@
  ],
  "clave": "2026-27",
  "temporada": 2026,
- "generado": "2026-12-03 09:05",
+ "generado": "2026-12-03 23:14",
  "congelada": false
 }
