@@ -1,9 +1,9 @@
-  [espn] 64 partidos leídos (0 errores)
-  [espn] bundesliga: 52 en la base, 45 jugados, 45 con córners
-  [espn] laliga: 58 en la base, 53 jugados, 53 con córners
-  [espn] ligue1: 51 en la base, 45 jugados, 45 con córners
-  [espn] premier: 67 en la base, 60 jugados, 60 con córners
-  [espn] seriea: 64 en la base, 60 jugados, 60 con córners
+  [espn] 60 partidos leídos (0 errores)
+  [espn] bundesliga: 54 en la base, 45 jugados, 45 con córners
+  [espn] laliga: 62 en la base, 53 jugados, 53 con córners
+  [espn] ligue1: 54 en la base, 45 jugados, 45 con córners
+  [espn] premier: 70 en la base, 60 jugados, 60 con córners
+  [espn] seriea: 68 en la base, 60 jugados, 60 con córners
    2026-12-03T20:00 Tottenham 1-1 Fulham · córners 6 · amarillas 3 · tiros 21
    2026-12-02T20:30 Barcelona 2-1 Atletico Madrid · córners 12 · amarillas 5 · tiros 23
    2026-12-02T20:15 Bournemouth 0-0 Brighton · córners 8 · amarillas 3 · tiros 28
