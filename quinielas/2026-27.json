@@ -353,5 +353,12 @@
  "clave": "2026-27",
  "temporada": 2026,
  "generado": "2026-12-05 05:36",
- "congelada": false
+ "congelada": true,
+ "resumen": {
+  "jugados": 0,
+  "aciertos": 0,
+  "con_dobles": 0,
+  "pronosticados": 0,
+  "pleno": null
+ }
 }

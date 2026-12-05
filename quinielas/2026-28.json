@@ -1,0 +1,365 @@
+{
+ "jornada": 28,
+ "cierre": "2026-12-08T18:45:00+01:00",
+ "partidos": [
+  {
+   "n": 1,
+   "local": "Villarreal",
+   "visitante": "Sabah FA",
+   "cuando": "M 18:45",
+   "local_completo": "Villarreal C.F.",
+   "visitante_completo": "Sabah FA",
+   "liga": null,
+   "eq_local": "Villarreal",
+   "eq_visitante": null,
+   "prob": null,
+   "doble": null
+  },
+  {
+   "n": 2,
+   "local": "Man. United",
+   "visitante": "Leipzig",
+   "cuando": "M 21:00",
+   "local_completo": "Manchester United FC",
+   "visitante_completo": "RB Leipzig",
+   "liga": "eu",
+   "eq_local": "Manchester United",
+   "eq_visitante": "RasenBallsport Leipzig",
+   "prob": [
+    0.28,
+    0.1886,
+    0.5314
+   ],
+   "liga_local": "premier",
+   "liga_visitante": "bundesliga",
+   "goles_esp": [
+    1.69,
+    2.35
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 3,
+   "local": "Roma",
+   "visitante": "Sporting Lisboa",
+   "cuando": "M 21:00",
+   "local_completo": "Roma",
+   "visitante_completo": "Sporting Clube de Portugal",
+   "liga": "eu",
+   "eq_local": "Roma",
+   "eq_visitante": "Sporting Gijón",
+   "prob": [
+    0.8768,
+    0.081,
+    0.0422
+   ],
+   "liga_local": "seriea",
+   "liga_visitante": "es2",
+   "goles_esp": [
+    3.45,
+    0.71
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 4,
+   "local": "Aston Villa FC",
+   "visitante": "PSG",
+   "cuando": "M 21:00",
+   "local_completo": "Aston Villa FC",
+   "visitante_completo": "Paris Saint-Germain FC",
+   "liga": "eu",
+   "eq_local": "Aston Villa",
+   "eq_visitante": "Paris Saint Germain",
+   "prob": [
+    0.3176,
+    0.226,
+    0.4565
+   ],
+   "liga_local": "premier",
+   "liga_visitante": "ligue1",
+   "goles_esp": [
+    1.39,
+    1.71
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 5,
+   "local": "Nápoles",
+   "visitante": "Brujas",
+   "cuando": "M 21:00",
+   "local_completo": "Napoli",
+   "visitante_completo": "Club Brugge KV",
+   "liga": "eu",
+   "eq_local": "Napoli",
+   "eq_visitante": "Club Brugge",
+   "prob": [
+    0.4027,
+    0.2226,
+    0.3747
+   ],
+   "liga_local": "seriea",
+   "liga_visitante": "bel",
+   "goles_esp": [
+    1.66,
+    1.6
+   ],
+   "signo": "1",
+   "doble": "12"
+  },
+  {
+   "n": 6,
+   "local": "Betis",
+   "visitante": "Como 1907",
+   "cuando": "X 18:45",
+   "local_completo": "Real Betis Balompié",
+   "visitante_completo": "Como 1907",
+   "liga": "eu",
+   "eq_local": "Real Betis",
+   "eq_visitante": "Como",
+   "prob": [
+    0.2748,
+    0.244,
+    0.4812
+   ],
+   "liga_local": "laliga",
+   "liga_visitante": "seriea",
+   "goles_esp": [
+    1.1,
+    1.55
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 7,
+   "local": "B. Dortmund",
+   "visitante": "Inter Milan",
+   "cuando": "X 21:00",
+   "local_completo": "BV Borussia Dortmund",
+   "visitante_completo": "Inter Milán",
+   "liga": "eu",
+   "eq_local": "Borussia Dortmund",
+   "eq_visitante": "Inter",
+   "prob": [
+    0.4193,
+    0.2169,
+    0.3638
+   ],
+   "liga_local": "bundesliga",
+   "liga_visitante": "seriea",
+   "goles_esp": [
+    1.77,
+    1.64
+   ],
+   "signo": "1",
+   "doble": "12"
+  },
+  {
+   "n": 8,
+   "local": "PSV",
+   "visitante": "At. Madrid",
+   "cuando": "X 21:00",
+   "local_completo": "PSV Eindhoven",
+   "visitante_completo": "Club Atlético de Madrid",
+   "liga": "eu",
+   "eq_local": "PSV Eindhoven",
+   "eq_visitante": "Atletico Madrid",
+   "prob": [
+    0.4315,
+    0.2007,
+    0.3679
+   ],
+   "liga_local": "ned",
+   "liga_visitante": "laliga",
+   "goles_esp": [
+    2.04,
+    1.87
+   ],
+   "signo": "1",
+   "doble": "12"
+  },
+  {
+   "n": 9,
+   "local": "Liverpool",
+   "visitante": "Oporto",
+   "cuando": "X 21:00",
+   "local_completo": "Liverpool FC",
+   "visitante_completo": "FC Porto",
+   "liga": "eu",
+   "eq_local": "Liverpool",
+   "eq_visitante": "FC Porto",
+   "prob": [
+    0.465,
+    0.258,
+    0.277
+   ],
+   "liga_local": "premier",
+   "liga_visitante": "por",
+   "goles_esp": [
+    1.41,
+    1.02
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 10,
+   "local": "Lens",
+   "visitante": "Bodo-Glimt",
+   "cuando": "X 21:00",
+   "local_completo": "Lens",
+   "visitante_completo": "Bodo / Glimt",
+   "liga": "eu",
+   "eq_local": "Lens",
+   "eq_visitante": "Bodo/Glimt",
+   "prob": [
+    0.5762,
+    0.189,
+    0.2347
+   ],
+   "liga_local": "ligue1",
+   "liga_visitante": "nor",
+   "goles_esp": [
+    2.3,
+    1.43
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 11,
+   "local": "Arsenal",
+   "visitante": "Real Madrid",
+   "cuando": "X 21:00",
+   "local_completo": "Arsenal FC",
+   "visitante_completo": "Real Madrid C.F.",
+   "liga": "eu",
+   "eq_local": "Arsenal",
+   "eq_visitante": "Real Madrid",
+   "prob": [
+    0.4602,
+    0.2485,
+    0.2913
+   ],
+   "liga_local": "premier",
+   "liga_visitante": "laliga",
+   "goles_esp": [
+    1.49,
+    1.13
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 12,
+   "local": "Marseille",
+   "visitante": "Celta",
+   "cuando": "J 18:45",
+   "local_completo": "Olympique de Marseille",
+   "visitante_completo": "R.C. Celta de Vigo",
+   "liga": "eu",
+   "eq_local": "Marseille",
+   "eq_visitante": "Celta Vigo",
+   "prob": [
+    0.5744,
+    0.2175,
+    0.2081
+   ],
+   "liga_local": "ligue1",
+   "liga_visitante": "laliga",
+   "goles_esp": [
+    1.85,
+    1.02
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 13,
+   "local": "R. Sociedad",
+   "visitante": "Torreense",
+   "cuando": "J 21:00",
+   "local_completo": "Real Sociedad",
+   "visitante_completo": "Torreense",
+   "liga": null,
+   "eq_local": "Real Sociedad",
+   "eq_visitante": null,
+   "prob": null,
+   "doble": null
+  },
+  {
+   "n": 14,
+   "local": "Getafe",
+   "visitante": "Inter Club d'Escaldes",
+   "cuando": "J 18:45",
+   "local_completo": "Getafe C.F.",
+   "visitante_completo": "Inter Club d'Escaldes",
+   "liga": "eu",
+   "eq_local": "Getafe",
+   "eq_visitante": "Inter",
+   "prob": [
+    0.1331,
+    0.1807,
+    0.6862
+   ],
+   "liga_local": "laliga",
+   "liga_visitante": "seriea",
+   "goles_esp": [
+    0.84,
+    2.18
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 15,
+   "local": "Barcelona",
+   "visitante": "Man. City",
+   "cuando": "M 21:00",
+   "local_completo": "Fútbol Club Barcelona",
+   "visitante_completo": "Manchester City FC",
+   "liga": "eu",
+   "eq_local": "Barcelona",
+   "eq_visitante": "Manchester City",
+   "prob": [
+    0.5638,
+    0.1839,
+    0.2523
+   ],
+   "liga_local": "laliga",
+   "liga_visitante": "premier",
+   "goles_esp": [
+    2.42,
+    1.61
+   ],
+   "signo": "1",
+   "pleno": {
+    "local": "M",
+    "visitante": "1",
+    "prob": 0.1408,
+    "cat_local": [
+     0.088,
+     0.215,
+     0.26,
+     0.437
+    ],
+    "cat_visitante": [
+     0.201,
+     0.322,
+     0.259,
+     0.218
+    ]
+   },
+   "doble": null
+  }
+ ],
+ "clave": "2026-28",
+ "temporada": 2026,
+ "generado": "2026-12-05 16:56",
+ "congelada": false
+}
