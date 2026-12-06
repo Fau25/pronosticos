@@ -1,13 +1,13 @@
-  [espn] 60 partidos leídos (0 errores)
-  [espn] bundesliga: 54 en la base, 51 jugados, 51 con córners
-  [espn] laliga: 63 en la base, 56 jugados, 56 con córners
-  [espn] ligue1: 54 en la base, 47 jugados, 47 con córners
-  [espn] premier: 70 en la base, 65 jugados, 65 con córners
-  [espn] seriea: 70 en la base, 63 jugados, 63 con córners
-   2026-12-05T17:00 Frosinone 4-4 Inter · córners 12 · amarillas 3 · tiros 49
-   2026-12-05T16:35 Manchester United 3-1 Coventry · córners 9 · amarillas 4 · tiros 34
-   2026-12-05T16:15 Lille 1-1 Auxerre · córners 12 · amarillas 7 · tiros 40
-   2026-12-05T15:15 Rayo Vallecano 2-1 Levante · córners 16 · amarillas 2 · tiros 38
-   2026-12-05T15:00 Bournemouth 0-2 Hull · córners 15 · amarillas 3 · tiros 30
+  [espn] 59 partidos leídos (0 errores)
+  [espn] bundesliga: 54 en la base, 52 jugados, 52 con córners
+  [espn] laliga: 63 en la base, 58 jugados, 58 con córners
+  [espn] ligue1: 54 en la base, 51 jugados, 51 con córners
+  [espn] premier: 70 en la base, 67 jugados, 67 con córners
+  [espn] seriea: 70 en la base, 64 jugados, 64 con córners
+   2026-12-05T20:00 Barcelona 4-1 Celta Vigo · córners 5 · amarillas 6 · tiros 29
+   2026-12-05T20:00 Brentford 1-1 Manchester City · córners 11 · amarillas 2 · tiros 31
+   2026-12-05T19:45 Napoli 0-1 Lecce · córners 15 · amarillas 1 · tiros 29
+   2026-12-05T19:45 Monaco 2-1 Angers · córners 10 · amarillas 3 · tiros 20
+   2026-12-05T19:45 Lens 0-1 Le Havre · córners 13 · amarillas 4 · tiros 34
   [espn] equipos sin emparejar: Deportivo
   AVISO: ESPN: equipos sin emparejar con Understat (Deportivo)
