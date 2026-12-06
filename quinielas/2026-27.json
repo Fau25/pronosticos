@@ -143,7 +143,18 @@
     1.25
    ],
    "signo": "1",
-   "doble": null
+   "doble": null,
+   "resultado": {
+    "goles": [
+     2,
+     0
+    ],
+    "signo": "1",
+    "cat": [
+     "2",
+     "0"
+    ]
+   }
   },
   {
    "n": 6,
@@ -399,10 +410,10 @@
  "generado": "2026-12-05 05:36",
  "congelada": true,
  "resumen": {
-  "jugados": 4,
-  "aciertos": 3,
-  "con_dobles": 3,
-  "pronosticados": 4,
+  "jugados": 5,
+  "aciertos": 4,
+  "con_dobles": 4,
+  "pronosticados": 5,
   "pleno": null
  }
 }
