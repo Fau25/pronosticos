@@ -275,7 +275,18 @@
     0.97
    ],
    "signo": "1",
-   "doble": null
+   "doble": null,
+   "resultado": {
+    "goles": [
+     4,
+     3
+    ],
+    "signo": "1",
+    "cat": [
+     "M",
+     "M"
+    ]
+   }
   },
   {
    "n": 10,
@@ -363,7 +374,18 @@
     1.39
    ],
    "signo": "1",
-   "doble": null
+   "doble": null,
+   "resultado": {
+    "goles": [
+     4,
+     1
+    ],
+    "signo": "1",
+    "cat": [
+     "M",
+     "1"
+    ]
+   }
   },
   {
    "n": 13,
@@ -476,10 +498,10 @@
  "generado": "2026-12-05 05:36",
  "congelada": true,
  "resumen": {
-  "jugados": 11,
-  "aciertos": 6,
-  "con_dobles": 6,
-  "pronosticados": 11,
+  "jugados": 13,
+  "aciertos": 8,
+  "con_dobles": 8,
+  "pronosticados": 13,
   "pleno": null
  }
 }

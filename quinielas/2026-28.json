@@ -50,15 +50,15 @@
    "eq_local": "Roma",
    "eq_visitante": "Sporting Gijón",
    "prob": [
-    0.8763,
-    0.0814,
-    0.0424
+    0.8647,
+    0.0899,
+    0.0454
    ],
    "liga_local": "seriea",
    "liga_visitante": "es2",
    "goles_esp": [
-    3.44,
-    0.71
+    3.23,
+    0.67
    ],
    "signo": "1",
    "doble": null
@@ -194,14 +194,14 @@
    "eq_local": "Liverpool",
    "eq_visitante": "FC Porto",
    "prob": [
-    0.5042,
-    0.2432,
-    0.2526
+    0.5008,
+    0.2443,
+    0.2549
    ],
    "liga_local": "premier",
    "liga_visitante": "por",
    "goles_esp": [
-    1.57,
+    1.56,
     1.03
    ],
    "signo": "1",
@@ -218,14 +218,14 @@
    "eq_local": "Lens",
    "eq_visitante": "Bodo/Glimt",
    "prob": [
-    0.5659,
-    0.189,
-    0.2451
+    0.5656,
+    0.1889,
+    0.2455
    ],
    "liga_local": "ligue1",
    "liga_visitante": "nor",
    "goles_esp": [
-    2.31,
+    2.32,
     1.49
    ],
    "signo": "1",
@@ -360,6 +360,6 @@
  ],
  "clave": "2026-28",
  "temporada": 2026,
- "generado": "2026-12-06 19:00",
+ "generado": "2026-12-07 21:07",
  "congelada": false
 }

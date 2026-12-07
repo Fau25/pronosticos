@@ -3,11 +3,11 @@
   [espn] laliga: 64 en la base, 62 jugados, 62 con córners
   [espn] ligue1: 54 en la base, 54 jugados, 54 con córners
   [espn] premier: 70 en la base, 70 jugados, 70 con córners
-  [espn] seriea: 70 en la base, 68 jugados, 68 con córners
+  [espn] seriea: 70 en la base, 69 jugados, 69 con córners
+   2026-12-07T17:30 Venezia 2-1 Sassuolo · córners 11 · amarillas 7 · tiros 40
    2026-12-06T20:00 Atletico Madrid 5-6 Real Betis · córners 11 · amarillas 2 · tiros 28
    2026-12-06T19:45 AC Milan 1-0 Parma Calcio 1913 · córners 11 · amarillas 2 · tiros 23
    2026-12-06T19:45 Marseille 1-0 Nice · córners 11 · amarillas 5 · tiros 31
    2026-12-06T17:30 Getafe 0-3 Valencia · córners 7 · amarillas 4 · tiros 24
-   2026-12-06T17:00 Juventus 4-0 Udinese · córners 10 · amarillas 2 · tiros 20
   [espn] equipos sin emparejar: Deportivo
   AVISO: ESPN: equipos sin emparejar con Understat (Deportivo)
