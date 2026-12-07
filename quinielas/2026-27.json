@@ -209,7 +209,18 @@
     0.98
    ],
    "signo": "2",
-   "doble": "12"
+   "doble": "12",
+   "resultado": {
+    "goles": [
+     0,
+     3
+    ],
+    "signo": "2",
+    "cat": [
+     "0",
+     "M"
+    ]
+   }
   },
   {
    "n": 8,
@@ -231,7 +242,18 @@
     1.11
    ],
    "signo": "1",
-   "doble": null
+   "doble": null,
+   "resultado": {
+    "goles": [
+     5,
+     6
+    ],
+    "signo": "2",
+    "cat": [
+     "M",
+     "M"
+    ]
+   }
   },
   {
    "n": 9,
@@ -308,7 +330,18 @@
     1.66
    ],
    "signo": "2",
-   "doble": null
+   "doble": null,
+   "resultado": {
+    "goles": [
+     0,
+     0
+    ],
+    "signo": "X",
+    "cat": [
+     "0",
+     "0"
+    ]
+   }
   },
   {
    "n": 12,
@@ -385,7 +418,18 @@
     1.33
    ],
    "signo": "2",
-   "doble": "12"
+   "doble": "12",
+   "resultado": {
+    "goles": [
+     0,
+     0
+    ],
+    "signo": "X",
+    "cat": [
+     "0",
+     "0"
+    ]
+   }
   },
   {
    "n": 15,
@@ -432,10 +476,10 @@
  "generado": "2026-12-05 05:36",
  "congelada": true,
  "resumen": {
-  "jugados": 7,
-  "aciertos": 5,
-  "con_dobles": 5,
-  "pronosticados": 7,
+  "jugados": 11,
+  "aciertos": 6,
+  "con_dobles": 6,
+  "pronosticados": 11,
   "pleno": null
  }
 }
