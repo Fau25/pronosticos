@@ -490,7 +490,18 @@
      0.086
     ]
    },
-   "doble": null
+   "doble": null,
+   "resultado": {
+    "goles": [
+     6,
+     1
+    ],
+    "signo": "1",
+    "cat": [
+     "M",
+     "1"
+    ]
+   }
   }
  ],
  "clave": "2026-27",
@@ -498,10 +509,10 @@
  "generado": "2026-12-05 05:36",
  "congelada": true,
  "resumen": {
-  "jugados": 13,
+  "jugados": 14,
   "aciertos": 8,
   "con_dobles": 8,
   "pronosticados": 13,
-  "pleno": null
+  "pleno": true
  }
 }
