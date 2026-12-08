@@ -26,18 +26,18 @@
    "eq_local": "Manchester United",
    "eq_visitante": "RasenBallsport Leipzig",
    "prob": [
-    0.28,
-    0.1886,
-    0.5314
+    0.3601,
+    0.1936,
+    0.4463
    ],
    "liga_local": "premier",
    "liga_visitante": "bundesliga",
    "goles_esp": [
-    1.69,
-    2.35
+    1.96,
+    2.19
    ],
    "signo": "2",
-   "doble": null
+   "doble": "12"
   },
   {
    "n": 3,
@@ -50,14 +50,14 @@
    "eq_local": "Roma",
    "eq_visitante": "Sporting Gijón",
    "prob": [
-    0.8647,
-    0.0899,
-    0.0454
+    0.8407,
+    0.1047,
+    0.0546
    ],
    "liga_local": "seriea",
    "liga_visitante": "es2",
    "goles_esp": [
-    3.23,
+    2.99,
     0.67
    ],
    "signo": "1",
@@ -74,15 +74,15 @@
    "eq_local": "Aston Villa",
    "eq_visitante": "Paris Saint Germain",
    "prob": [
-    0.3176,
-    0.226,
-    0.4565
+    0.2915,
+    0.2174,
+    0.4911
    ],
    "liga_local": "premier",
    "liga_visitante": "ligue1",
    "goles_esp": [
     1.39,
-    1.71
+    1.85
    ],
    "signo": "2",
    "doble": null
@@ -98,17 +98,17 @@
    "eq_local": "Napoli",
    "eq_visitante": "Club Brugge",
    "prob": [
-    0.4027,
-    0.2226,
-    0.3747
+    0.3756,
+    0.227,
+    0.3974
    ],
    "liga_local": "seriea",
    "liga_visitante": "bel",
    "goles_esp": [
-    1.66,
+    1.55,
     1.6
    ],
-   "signo": "1",
+   "signo": "2",
    "doble": "12"
   },
   {
@@ -122,18 +122,18 @@
    "eq_local": "Real Betis",
    "eq_visitante": "Como",
    "prob": [
-    0.2748,
-    0.244,
-    0.4812
+    0.3387,
+    0.2278,
+    0.4334
    ],
    "liga_local": "laliga",
    "liga_visitante": "seriea",
    "goles_esp": [
-    1.1,
-    1.55
+    1.44,
+    1.66
    ],
    "signo": "2",
-   "doble": null
+   "doble": "12"
   },
   {
    "n": 7,
@@ -146,18 +146,18 @@
    "eq_local": "Borussia Dortmund",
    "eq_visitante": "Inter",
    "prob": [
-    0.4193,
-    0.2169,
-    0.3638
+    0.4583,
+    0.2107,
+    0.331
    ],
    "liga_local": "bundesliga",
    "liga_visitante": "seriea",
    "goles_esp": [
-    1.77,
-    1.64
+    1.92,
+    1.61
    ],
    "signo": "1",
-   "doble": "12"
+   "doble": null
   },
   {
    "n": 8,
@@ -170,18 +170,18 @@
    "eq_local": "PSV Eindhoven",
    "eq_visitante": "Atletico Madrid",
    "prob": [
-    0.4223,
-    0.2032,
-    0.3745
+    0.5125,
+    0.1789,
+    0.3086
    ],
    "liga_local": "ned",
    "liga_visitante": "laliga",
    "goles_esp": [
-    1.97,
-    1.85
+    2.57,
+    2.01
    ],
    "signo": "1",
-   "doble": "12"
+   "doble": null
   },
   {
    "n": 9,
@@ -194,15 +194,15 @@
    "eq_local": "Liverpool",
    "eq_visitante": "FC Porto",
    "prob": [
-    0.5008,
-    0.2443,
-    0.2549
+    0.456,
+    0.2495,
+    0.2945
    ],
    "liga_local": "premier",
    "liga_visitante": "por",
    "goles_esp": [
-    1.56,
-    1.03
+    1.47,
+    1.13
    ],
    "signo": "1",
    "doble": null
@@ -218,15 +218,15 @@
    "eq_local": "Lens",
    "eq_visitante": "Bodo/Glimt",
    "prob": [
-    0.5656,
-    0.1889,
-    0.2455
+    0.5381,
+    0.1981,
+    0.2637
    ],
    "liga_local": "ligue1",
    "liga_visitante": "nor",
    "goles_esp": [
-    2.32,
-    1.49
+    2.16,
+    1.48
    ],
    "signo": "1",
    "doble": null
@@ -242,15 +242,15 @@
    "eq_local": "Arsenal",
    "eq_visitante": "Real Madrid",
    "prob": [
-    0.4602,
-    0.2485,
-    0.2913
+    0.4618,
+    0.2498,
+    0.2885
    ],
    "liga_local": "premier",
    "liga_visitante": "laliga",
    "goles_esp": [
-    1.49,
-    1.13
+    1.48,
+    1.11
    ],
    "signo": "1",
    "doble": null
@@ -266,15 +266,15 @@
    "eq_local": "Marseille",
    "eq_visitante": "Celta Vigo",
    "prob": [
-    0.5744,
-    0.2175,
-    0.2081
+    0.6182,
+    0.2032,
+    0.1786
    ],
    "liga_local": "ligue1",
    "liga_visitante": "laliga",
    "goles_esp": [
-    1.85,
-    1.02
+    1.99,
+    0.97
    ],
    "signo": "1",
    "doble": null
@@ -303,15 +303,15 @@
    "eq_local": "Getafe",
    "eq_visitante": "Inter",
    "prob": [
-    0.1331,
-    0.1807,
-    0.6862
+    0.1167,
+    0.1571,
+    0.7262
    ],
    "liga_local": "laliga",
    "liga_visitante": "seriea",
    "goles_esp": [
-    0.84,
-    2.18
+    0.9,
+    2.49
    ],
    "signo": "2",
    "doble": null
@@ -327,32 +327,32 @@
    "eq_local": "Barcelona",
    "eq_visitante": "Manchester City",
    "prob": [
-    0.5638,
-    0.1839,
-    0.2523
+    0.5714,
+    0.1828,
+    0.2459
    ],
    "liga_local": "laliga",
    "liga_visitante": "premier",
    "goles_esp": [
-    2.42,
-    1.61
+    2.44,
+    1.58
    ],
    "signo": "1",
    "pleno": {
     "local": "M",
     "visitante": "1",
-    "prob": 0.1408,
+    "prob": 0.1433,
     "cat_local": [
-     0.088,
-     0.215,
-     0.26,
-     0.437
+     0.087,
+     0.213,
+     0.259,
+     0.441
     ],
     "cat_visitante": [
-     0.201,
-     0.322,
-     0.259,
-     0.218
+     0.206,
+     0.325,
+     0.257,
+     0.212
     ]
    },
    "doble": null
@@ -360,6 +360,6 @@
  ],
  "clave": "2026-28",
  "temporada": 2026,
- "generado": "2026-12-07 21:07",
+ "generado": "2026-12-08 09:25",
  "congelada": false
 }
