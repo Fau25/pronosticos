@@ -1,4 +1,4 @@
-cruces entre ligas: 655 partidos
+cruces entre ligas: 656 partidos
 {
  "fuerza": {
   "aut": 0.8491,
@@ -18,32 +18,32 @@ cruces entre ligas: 655 partidos
   "tur": 0.9349
  },
  "partidos_ajuste": 563,
- "partidos_validacion": 92,
+ "partidos_validacion": 93,
  "validacion_desviacion": {
-  "sin_ajuste": 151.66,
-  "a_ojo": 127.83,
-  "medido": 129.4
+  "sin_ajuste": 151.45,
+  "a_ojo": 127.71,
+  "medido": 129.28
  },
  "validacion_cruzada": {
-  "sin_ajuste": 1171.67,
-  "a_ojo": 1022.21,
-  "medido": 1031.58
+  "sin_ajuste": 1171.14,
+  "a_ojo": 1021.82,
+  "medido": 1031.22
  },
  "fuerza_final": {
   "aut": 0.8307,
-  "bel": 1.0133,
+  "bel": 1.0132,
   "bundesliga": 1.2268,
   "den": 0.9382,
-  "gre": 0.8582,
-  "laliga": 1.1994,
-  "ligue1": 1.202,
-  "ned": 0.9385,
-  "nor": 0.8249,
+  "gre": 0.8581,
+  "laliga": 1.1993,
+  "ligue1": 1.2019,
+  "ned": 0.9376,
+  "nor": 0.8265,
   "por": 0.9525,
-  "premier": 1.3919,
+  "premier": 1.3917,
   "sco": 0.8104,
-  "seriea": 1.1876,
-  "swe": 0.8877,
-  "tur": 0.9513
+  "seriea": 1.1875,
+  "swe": 0.8876,
+  "tur": 0.9512
  }
 }
