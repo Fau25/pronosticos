@@ -1,9 +1,9 @@
   [espn] 49 partidos leídos (0 errores)
-  [espn] bundesliga: 54 en la base, 54 jugados, 54 con córners
-  [espn] laliga: 64 en la base, 63 jugados, 63 con córners
-  [espn] ligue1: 54 en la base, 54 jugados, 54 con córners
+  [espn] bundesliga: 55 en la base, 54 jugados, 54 con córners
+  [espn] laliga: 65 en la base, 63 jugados, 63 con córners
+  [espn] ligue1: 55 en la base, 54 jugados, 54 con córners
   [espn] premier: 70 en la base, 70 jugados, 70 con córners
-  [espn] seriea: 70 en la base, 70 jugados, 70 con córners
+  [espn] seriea: 71 en la base, 70 jugados, 70 con córners
    2026-12-07T20:00 Sevilla 6-1 Malaga · córners 9 · amarillas 5 · tiros 26
    2026-12-07T19:45 Fiorentina 3-1 Cagliari · córners 11 · amarillas 3 · tiros 32
    2026-12-07T17:30 Venezia 2-1 Sassuolo · córners 11 · amarillas 7 · tiros 40
