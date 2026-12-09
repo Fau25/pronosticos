@@ -1,2 +1,1 @@
-  [champions] 2026-12-04: error (<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)>)
   [champions] 18 partidos leídos · en la base: 108 (101 jugados)
