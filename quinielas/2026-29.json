@@ -233,13 +233,13 @@
    "eq_local": "Valencia",
    "eq_visitante": "Barcelona",
    "prob": [
-    0.0308,
-    0.0692,
-    0.8999
+    0.0318,
+    0.0709,
+    0.8973
    ],
    "goles_esp": [
     0.6,
-    3.54
+    3.51
    ],
    "signo": "2",
    "doble": null
@@ -255,13 +255,13 @@
    "eq_local": "Alavés",
    "eq_visitante": "Real Madrid",
    "prob": [
-    0.1382,
-    0.1537,
-    0.7081
+    0.1409,
+    0.1556,
+    0.7035
    ],
    "goles_esp": [
-    1.13,
-    2.69
+    1.14,
+    2.66
    ],
    "signo": "2",
    "doble": null
@@ -277,13 +277,13 @@
    "eq_local": "Real Sociedad",
    "eq_visitante": "Atlético Madrid",
    "prob": [
-    0.28,
-    0.2272,
-    0.4928
+    0.2834,
+    0.2252,
+    0.4914
    ],
    "goles_esp": [
-    1.25,
-    1.73
+    1.28,
+    1.75
    ],
    "signo": "2",
    "doble": null
@@ -299,13 +299,13 @@
    "eq_local": "Espanyol",
    "eq_visitante": "Sevilla",
    "prob": [
-    0.4767,
-    0.2493,
-    0.274
+    0.4564,
+    0.2577,
+    0.2859
    ],
    "goles_esp": [
-    1.49,
-    1.07
+    1.4,
+    1.05
    ],
    "signo": "1",
    "doble": null
@@ -352,6 +352,6 @@
  ],
  "clave": "2026-29",
  "temporada": 2026,
- "generado": "2026-12-09 08:49",
+ "generado": "2026-12-09 22:14",
  "congelada": false
 }
