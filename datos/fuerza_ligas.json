@@ -17,32 +17,32 @@
   "tur": 0.9349
  },
  "partidos_ajuste": 563,
- "partidos_validacion": 100,
+ "partidos_validacion": 107,
  "validacion_desviacion": {
-  "sin_ajuste": 162.96,
-  "a_ojo": 139.11,
-  "medido": 140.71
+  "sin_ajuste": 174.12,
+  "a_ojo": 148.69,
+  "medido": 150.33
  },
  "validacion_cruzada": {
-  "sin_ajuste": 1182.89,
-  "a_ojo": 1033.54,
-  "medido": 1042.76
+  "sin_ajuste": 1193.96,
+  "a_ojo": 1042.92,
+  "medido": 1052.06
  },
  "fuerza_final": {
-  "aut": 0.8305,
-  "bel": 1.0148,
-  "bundesliga": 1.2305,
-  "den": 0.9388,
-  "gre": 0.8543,
-  "laliga": 1.1992,
-  "ligue1": 1.199,
-  "ned": 0.9373,
-  "nor": 0.8265,
-  "por": 0.9554,
-  "premier": 1.3901,
-  "sco": 0.8107,
-  "seriea": 1.1844,
-  "swe": 0.8872,
-  "tur": 0.9539
+  "aut": 0.8288,
+  "bel": 1.0149,
+  "bundesliga": 1.2297,
+  "den": 0.9387,
+  "gre": 0.8545,
+  "laliga": 1.2012,
+  "ligue1": 1.2007,
+  "ned": 0.9366,
+  "nor": 0.8254,
+  "por": 0.9562,
+  "premier": 1.3887,
+  "sco": 0.8106,
+  "seriea": 1.1843,
+  "swe": 0.8873,
+  "tur": 0.9555
  }
 }
