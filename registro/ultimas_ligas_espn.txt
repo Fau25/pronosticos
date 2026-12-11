@@ -1,13 +1,13 @@
   [espn] 48 partidos leídos (0 errores)
-  [espn] bundesliga: 63 en la base, 54 jugados, 54 con córners
-  [espn] laliga: 73 en la base, 64 jugados, 64 con córners
-  [espn] ligue1: 63 en la base, 54 jugados, 54 con córners
+  [espn] bundesliga: 63 en la base, 55 jugados, 55 con córners
+  [espn] laliga: 73 en la base, 65 jugados, 65 con córners
+  [espn] ligue1: 63 en la base, 55 jugados, 55 con córners
   [espn] premier: 79 en la base, 70 jugados, 70 con córners
-  [espn] seriea: 78 en la base, 70 jugados, 70 con córners
+  [espn] seriea: 78 en la base, 71 jugados, 71 con córners
+   2026-12-11T20:00 Elche 0-0 Sevilla · córners 7 · amarillas 3 · tiros 23
+   2026-12-11T19:45 Udinese 2-3 Frosinone · córners 12 · amarillas 8 · tiros 38
+   2026-12-11T19:45 Auxerre 1-1 Toulouse · córners 12 · amarillas 4 · tiros 26
+   2026-12-11T19:30 Hamburger SV 1-3 Schalke 04 · córners 8 · amarillas 5 · tiros 23
    2026-12-09T19:00 Rayo Vallecano 0-5 Athletic Club · córners 10 · amarillas 3 · tiros 24
-   2026-12-07T20:00 Sevilla 6-1 Malaga · córners 9 · amarillas 5 · tiros 26
-   2026-12-07T19:45 Fiorentina 3-1 Cagliari · córners 11 · amarillas 3 · tiros 32
-   2026-12-07T17:30 Venezia 2-1 Sassuolo · córners 11 · amarillas 7 · tiros 40
-   2026-12-06T20:00 Atletico Madrid 5-6 Real Betis · córners 11 · amarillas 2 · tiros 28
   [espn] equipos sin emparejar: Deportivo
   AVISO: ESPN: equipos sin emparejar con Understat (Deportivo)
