@@ -10,4 +10,4 @@
   [extra] swe: 0 partidos (0 días con error)
   [extra] es2: 36 partidos (0 días con error)
   [extra] esf: 17 partidos (0 días con error)
-  [extra] en la base: 8167 partidos (8024 jugados)
+  [extra] en la base: 8167 partidos (8026 jugados)
