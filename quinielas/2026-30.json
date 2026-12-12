@@ -1,0 +1,285 @@
+{
+ "jornada": 30,
+ "cierre": "2026-12-15T21:00:00+01:00",
+ "partidos": [
+  {
+   "n": 1,
+   "local": "Antequera",
+   "visitante": "Villarreal",
+   "cuando": "M 21:00",
+   "local_completo": "Antequera",
+   "visitante_completo": "Villarreal C.F.",
+   "liga": null,
+   "eq_local": null,
+   "eq_visitante": "Villarreal",
+   "prob": null,
+   "doble": null
+  },
+  {
+   "n": 2,
+   "local": "R. Zaragoza",
+   "visitante": "Barcelona",
+   "cuando": "M 21:00",
+   "local_completo": "Real Zaragoza C.D.",
+   "visitante_completo": "Fútbol Club Barcelona",
+   "liga": null,
+   "eq_local": null,
+   "eq_visitante": "Barcelona",
+   "prob": null,
+   "doble": null
+  },
+  {
+   "n": 3,
+   "local": "Cartagena",
+   "visitante": "Sevilla",
+   "cuando": "M 21:00",
+   "local_completo": "Cartagena F.C.",
+   "visitante_completo": "Sevilla F.C.",
+   "liga": null,
+   "eq_local": null,
+   "eq_visitante": "Sevilla",
+   "prob": null,
+   "doble": null
+  },
+  {
+   "n": 4,
+   "local": "Castellón",
+   "visitante": "Albacete",
+   "cuando": "X 19:00",
+   "local_completo": "C.D. Castellón",
+   "visitante_completo": "Albacete Balomp.",
+   "liga": "es2",
+   "eq_local": "Castellón",
+   "eq_visitante": "Albacete",
+   "prob": [
+    0.6629,
+    0.2104,
+    0.1267
+   ],
+   "goles_esp": [
+    1.81,
+    0.64
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 5,
+   "local": "Arosa",
+   "visitante": "At. Madrid",
+   "cuando": "X 21:00",
+   "local_completo": "Arosa",
+   "visitante_completo": "Club Atlético de Madrid",
+   "liga": null,
+   "eq_local": null,
+   "eq_visitante": "Atletico Madrid",
+   "prob": null,
+   "doble": null
+  },
+  {
+   "n": 6,
+   "local": "Rayo Maj.",
+   "visitante": "Osasuna",
+   "cuando": "X 21:00",
+   "local_completo": "Rayo Majadahonda",
+   "visitante_completo": "C.At. de Osasuna",
+   "liga": "laliga",
+   "eq_local": "Rayo Vallecano",
+   "eq_visitante": "Osasuna",
+   "prob": [
+    0.4381,
+    0.2511,
+    0.3108
+   ],
+   "goles_esp": [
+    1.44,
+    1.17
+   ],
+   "signo": "1",
+   "doble": "12"
+  },
+  {
+   "n": 7,
+   "local": "Sant Andreu",
+   "visitante": "Valencia",
+   "cuando": "X 21:00",
+   "local_completo": "U.E. Sant Andreu",
+   "visitante_completo": "Valencia C.F.",
+   "liga": null,
+   "eq_local": null,
+   "eq_visitante": "Valencia",
+   "prob": null,
+   "doble": null
+  },
+  {
+   "n": 8,
+   "local": "Mirandés",
+   "visitante": "Deportivo",
+   "cuando": "X 21:00",
+   "local_completo": "Mirandés",
+   "visitante_completo": "Real Club Deportivo de la Coruña",
+   "liga": "eu",
+   "eq_local": "Randers FC",
+   "eq_visitante": "Deportivo La Coruna",
+   "prob": [
+    0.2322,
+    0.2215,
+    0.5462
+   ],
+   "liga_local": "den",
+   "liga_visitante": "laliga",
+   "goles_esp": [
+    1.1,
+    1.81
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 9,
+   "local": "Cádiz",
+   "visitante": "Sporting Gijón",
+   "cuando": "J 19:00",
+   "local_completo": "Cádiz C.F.",
+   "visitante_completo": "Real Sporting de Gijón",
+   "liga": "es2",
+   "eq_local": "Cádiz",
+   "eq_visitante": "Sporting Gijón",
+   "prob": [
+    0.4656,
+    0.2379,
+    0.2965
+   ],
+   "goles_esp": [
+    1.59,
+    1.22
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 10,
+   "local": "Granada",
+   "visitante": "Athletic",
+   "cuando": "J 21:00",
+   "local_completo": "Granada C.F.",
+   "visitante_completo": "Athletic Club Bilbao",
+   "liga": "eu",
+   "eq_local": "Granada",
+   "eq_visitante": "Athletic Club",
+   "prob": [
+    0.3164,
+    0.2444,
+    0.4392
+   ],
+   "liga_local": "es2",
+   "liga_visitante": "laliga",
+   "goles_esp": [
+    1.23,
+    1.5
+   ],
+   "signo": "2",
+   "doble": "12"
+  },
+  {
+   "n": 11,
+   "local": "Real Ávila",
+   "visitante": "Real Madrid",
+   "cuando": "J 21:00",
+   "local_completo": "Real Ávila",
+   "visitante_completo": "Real Madrid C.F.",
+   "liga": "laliga",
+   "eq_local": "Villarreal",
+   "eq_visitante": "Real Madrid",
+   "prob": [
+    0.3164,
+    0.2196,
+    0.464
+   ],
+   "goles_esp": [
+    1.45,
+    1.8
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 12,
+   "local": "Panathinaikos FC",
+   "visitante": "Brighton",
+   "cuando": "J 21:00",
+   "local_completo": "Panathinaikos FC",
+   "visitante_completo": "Brighton & Hove Albion Football Club",
+   "liga": "eu",
+   "eq_local": "Panathinaikos",
+   "eq_visitante": "Brighton",
+   "prob": [
+    0.2875,
+    0.2933,
+    0.4192
+   ],
+   "liga_local": "gre",
+   "liga_visitante": "premier",
+   "goles_esp": [
+    0.88,
+    1.13
+   ],
+   "signo": "2",
+   "doble": "2X"
+  },
+  {
+   "n": 13,
+   "local": "Atalanta",
+   "visitante": "Mjällby",
+   "cuando": "J 21:00",
+   "local_completo": "Atalanta",
+   "visitante_completo": "Mjällby AIF",
+   "liga": "eu",
+   "eq_local": "Atalanta",
+   "eq_visitante": "Mjällby AIF",
+   "prob": [
+    0.7245,
+    0.1593,
+    0.1162
+   ],
+   "liga_local": "seriea",
+   "liga_visitante": "swe",
+   "goles_esp": [
+    2.44,
+    0.88
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 14,
+   "local": "Gent",
+   "visitante": "Brann",
+   "cuando": "J 21:00",
+   "local_completo": "KAA Gent",
+   "visitante_completo": "Brann Bergen",
+   "liga": null,
+   "eq_local": "KAA Gent",
+   "eq_visitante": null,
+   "prob": null,
+   "doble": null
+  },
+  {
+   "n": 15,
+   "local": "Ajax",
+   "visitante": "Getafe",
+   "cuando": "J 21:00",
+   "local_completo": "AFC Ajax",
+   "visitante_completo": "Getafe C.F.",
+   "liga": null,
+   "eq_local": null,
+   "eq_visitante": "Getafe",
+   "prob": null,
+   "doble": null
+  }
+ ],
+ "clave": "2026-30",
+ "temporada": 2026,
+ "generado": "2026-12-12 23:41",
+ "congelada": false
+}

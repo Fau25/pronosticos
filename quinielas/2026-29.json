@@ -22,7 +22,18 @@
     1.55
    ],
    "signo": "1",
-   "doble": "12"
+   "doble": "12",
+   "resultado": {
+    "goles": [
+     3,
+     3
+    ],
+    "signo": "X",
+    "cat": [
+     "M",
+     "M"
+    ]
+   }
   },
   {
    "n": 2,
@@ -44,7 +55,18 @@
     1.06
    ],
    "signo": "1",
-   "doble": null
+   "doble": null,
+   "resultado": {
+    "goles": [
+     2,
+     0
+    ],
+    "signo": "1",
+    "cat": [
+     "2",
+     "0"
+    ]
+   }
   },
   {
    "n": 3,
@@ -66,7 +88,18 @@
     4.11
    ],
    "signo": "2",
-   "doble": null
+   "doble": null,
+   "resultado": {
+    "goles": [
+     0,
+     6
+    ],
+    "signo": "2",
+    "cat": [
+     "0",
+     "M"
+    ]
+   }
   },
   {
    "n": 4,
@@ -88,7 +121,18 @@
     1.52
    ],
    "signo": "1",
-   "doble": null
+   "doble": null,
+   "resultado": {
+    "goles": [
+     1,
+     1
+    ],
+    "signo": "X",
+    "cat": [
+     "1",
+     "1"
+    ]
+   }
   },
   {
    "n": 5,
@@ -242,7 +286,18 @@
     3.51
    ],
    "signo": "2",
-   "doble": null
+   "doble": null,
+   "resultado": {
+    "goles": [
+     1,
+     2
+    ],
+    "signo": "2",
+    "cat": [
+     "1",
+     "2"
+    ]
+   }
   },
   {
    "n": 12,
@@ -264,7 +319,18 @@
     2.66
    ],
    "signo": "2",
-   "doble": null
+   "doble": null,
+   "resultado": {
+    "goles": [
+     2,
+     3
+    ],
+    "signo": "2",
+    "cat": [
+     "2",
+     "M"
+    ]
+   }
   },
   {
    "n": 13,
@@ -353,5 +419,12 @@
  "clave": "2026-29",
  "temporada": 2026,
  "generado": "2026-12-12 13:25",
- "congelada": false
+ "congelada": true,
+ "resumen": {
+  "jugados": 6,
+  "aciertos": 4,
+  "con_dobles": 4,
+  "pronosticados": 6,
+  "pleno": null
+ }
 }
