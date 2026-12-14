@@ -52,13 +52,13 @@
    "eq_local": "Castellón",
    "eq_visitante": "Albacete",
    "prob": [
-    0.6617,
-    0.2112,
-    0.127
+    0.6992,
+    0.1887,
+    0.1121
    ],
    "goles_esp": [
-    1.8,
-    0.64
+    2.01,
+    0.65
    ],
    "signo": "1",
    "doble": null
@@ -146,13 +146,13 @@
    "eq_local": "Cádiz",
    "eq_visitante": "Sporting Gijón",
    "prob": [
-    0.4567,
-    0.2475,
-    0.2957
+    0.4583,
+    0.2477,
+    0.294
    ],
    "goles_esp": [
     1.49,
-    1.15
+    1.14
    ],
    "signo": "1",
    "doble": null
@@ -168,15 +168,15 @@
    "eq_local": "Granada",
    "eq_visitante": "Athletic Club",
    "prob": [
-    0.3129,
-    0.2538,
-    0.4333
+    0.3136,
+    0.2541,
+    0.4323
    ],
    "liga_local": "es2",
    "liga_visitante": "laliga",
    "goles_esp": [
     1.15,
-    1.41
+    1.4
    ],
    "signo": "2",
    "doble": "12"
@@ -214,15 +214,15 @@
    "eq_local": "Panathinaikos",
    "eq_visitante": "Brighton",
    "prob": [
-    0.2872,
-    0.2931,
-    0.4197
+    0.2869,
+    0.2898,
+    0.4233
    ],
    "liga_local": "gre",
    "liga_visitante": "premier",
    "goles_esp": [
-    0.88,
-    1.13
+    0.89,
+    1.15
    ],
    "signo": "2",
    "doble": "2X"
@@ -280,6 +280,6 @@
  ],
  "clave": "2026-30",
  "temporada": 2026,
- "generado": "2026-12-13 18:56",
+ "generado": "2026-12-14 11:56",
  "congelada": false
 }
