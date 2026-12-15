@@ -1,12 +1,12 @@
-Actualización 2026-12-14 10:53  ligas: laliga, premier, bundesliga, ligue1, seriea
+Actualización 2026-12-15 02:28  ligas: laliga, premier, bundesliga, ligue1, seriea
 
 1) football-data.co.uk
-  [football-data] laliga 2627: 152 partidos
-  [football-data] premier 2627: 140 partidos
-  [football-data] bundesliga 2627: 108 partidos
-  [football-data] ligue1 2627: 117 partidos
-  [football-data] seriea 2627: 140 partidos
-  -> tabla 'partidos': 657 filas (laliga, premier, bundesliga, ligue1, seriea)
+  [football-data] laliga 2627: 162 partidos
+  [football-data] premier 2627: 150 partidos
+  [football-data] bundesliga 2627: 117 partidos
+  [football-data] ligue1 2627: 126 partidos
+  [football-data] seriea 2627: 150 partidos
+  -> tabla 'partidos': 705 filas (laliga, premier, bundesliga, ligue1, seriea)
   -> tabla 'proximos': 48 partidos por jugar
 
 2) Understat
@@ -18,7 +18,7 @@ Actualización 2026-12-14 10:53  ligas: laliga, premier, bundesliga, ligue1, ser
   [understat] tiros: todo al día
 
 === RESUMEN DE LA BASE DE DATOS ===
-  partidos       4161 filas
+  partidos       4209 filas
   proximos         48 filas
   us_partidos    5256 filas
   us_tiros     100501 filas

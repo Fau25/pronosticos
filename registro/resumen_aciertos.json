@@ -1,37 +1,37 @@
 {
- "generado": "2026-12-14 11:55",
+ "generado": "2026-12-15 03:30",
  "destacados": {
   "mas_probable": [
    172,
    240
   ],
   "segura": [
-   191,
+   193,
    240
   ]
  },
  "todos": {
   "mas_probable": [
-   386,
-   514
+   389,
+   518
   ],
   "segura": [
-   417,
-   514
+   419,
+   518
   ]
  },
  "escalera": [
-  33,
+  34,
   45
  ],
  "apuesta_dia": {
   "recomendada": [
-   37,
+   36,
    44
   ],
   "las_3": [
-   102,
-   129
+   101,
+   130
   ]
  }
 }
