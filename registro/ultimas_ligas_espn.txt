@@ -1,9 +1,9 @@
-  [espn] 43 partidos leídos (0 errores)
-  [espn] bundesliga: 69 en la base, 63 jugados, 63 con córners
-  [espn] laliga: 78 en la base, 74 jugados, 74 con córners
+  [espn] 41 partidos leídos (0 errores)
+  [espn] bundesliga: 72 en la base, 63 jugados, 63 con córners
+  [espn] laliga: 83 en la base, 74 jugados, 74 con córners
   [espn] ligue1: 63 en la base, 63 jugados, 63 con córners
-  [espn] premier: 85 en la base, 80 jugados, 80 con córners
-  [espn] seriea: 85 en la base, 80 jugados, 80 con córners
+  [espn] premier: 89 en la base, 80 jugados, 80 con córners
+  [espn] seriea: 90 en la base, 80 jugados, 80 con córners
    2026-12-14T20:00 Espanyol 1-1 Celta Vigo · córners 18 · amarillas 4 · tiros 34
    2026-12-14T20:00 Hull 2-0 Tottenham · córners 17 · amarillas 7 · tiros 32
    2026-12-14T19:45 Juventus 1-2 Monza · córners 5 · amarillas 4 · tiros 18
