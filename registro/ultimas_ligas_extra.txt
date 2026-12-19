@@ -1,4 +1,4 @@
-  [extra] por: 22 partidos (0 días con error)
+  [extra] por: 24 partidos (0 días con error)
   [extra] ned: 17 partidos (0 días con error)
   [extra] bel: 27 partidos (0 días con error)
   [extra] sco: 16 partidos (0 días con error)
@@ -9,5 +9,5 @@
   [extra] nor: 8 partidos (0 días con error)
   [extra] swe: 0 partidos (0 días con error)
   [extra] es2: 25 partidos (0 días con error)
-  [extra] esf: 17 partidos (0 días con error)
-  [extra] en la base: 8188 partidos (8109 jugados)
+  [extra] esf: 12 partidos (0 días con error)
+  [extra] en la base: 8190 partidos (8109 jugados)
