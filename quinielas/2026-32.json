@@ -1,0 +1,339 @@
+{
+ "jornada": 32,
+ "cierre": "2026-12-26T13:30:00+01:00",
+ "partidos": [
+  {
+   "n": 1,
+   "local": "Aston Villa FC",
+   "visitante": "Leeds",
+   "cuando": "S 13:30",
+   "local_completo": "Aston Villa FC",
+   "visitante_completo": "Leeds",
+   "liga": "premier",
+   "eq_local": "Aston Villa",
+   "eq_visitante": "Leeds",
+   "prob": [
+    0.4485,
+    0.2407,
+    0.3109
+   ],
+   "goles_esp": [
+    1.54,
+    1.24
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 2,
+   "local": "Everton FC",
+   "visitante": "Sunderland AFC",
+   "cuando": "S 16:00",
+   "local_completo": "Everton FC",
+   "visitante_completo": "Sunderland AFC",
+   "liga": "premier",
+   "eq_local": "Everton",
+   "eq_visitante": "Sunderland",
+   "prob": [
+    0.457,
+    0.2584,
+    0.2847
+   ],
+   "goles_esp": [
+    1.4,
+    1.04
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 3,
+   "local": "Fulham",
+   "visitante": "Brighton",
+   "cuando": "S 16:00",
+   "local_completo": "Fulham FC",
+   "visitante_completo": "Brighton & Hove Albion Football Club",
+   "liga": "premier",
+   "eq_local": "Fulham",
+   "eq_visitante": "Brighton",
+   "prob": [
+    0.2575,
+    0.2838,
+    0.4587
+   ],
+   "goles_esp": [
+    0.84,
+    1.23
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 4,
+   "local": "Ipswich Town",
+   "visitante": "Brentford",
+   "cuando": "S 16:00",
+   "local_completo": "Ipswich Town F.C.",
+   "visitante_completo": "Brentford",
+   "liga": "premier",
+   "eq_local": "Ipswich",
+   "eq_visitante": "Brentford",
+   "prob": [
+    0.1603,
+    0.194,
+    0.6457
+   ],
+   "goles_esp": [
+    0.93,
+    2.08
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 5,
+   "local": "Tottenham",
+   "visitante": "Bournemouth",
+   "cuando": "S 16:00",
+   "local_completo": "Tottenham Hotspur FC",
+   "visitante_completo": "Bournemouth",
+   "liga": "premier",
+   "eq_local": "Tottenham",
+   "eq_visitante": "Bournemouth",
+   "prob": [
+    0.3995,
+    0.2723,
+    0.3282
+   ],
+   "goles_esp": [
+    1.22,
+    1.08
+   ],
+   "signo": "1",
+   "doble": "12"
+  },
+  {
+   "n": 6,
+   "local": "Hull City AFC",
+   "visitante": "Liverpool",
+   "cuando": "S 18:30",
+   "local_completo": "Hull City AFC",
+   "visitante_completo": "Liverpool FC",
+   "liga": "premier",
+   "eq_local": "Hull",
+   "eq_visitante": "Liverpool",
+   "prob": [
+    0.4665,
+    0.2622,
+    0.2713
+   ],
+   "goles_esp": [
+    1.38,
+    0.98
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 7,
+   "local": "Newcastle",
+   "visitante": "Man. City",
+   "cuando": "S 21:00",
+   "local_completo": "Newcastle United FC",
+   "visitante_completo": "Manchester City FC",
+   "liga": "premier",
+   "eq_local": "Newcastle United",
+   "eq_visitante": "Manchester City",
+   "prob": [
+    0.378,
+    0.2331,
+    0.3889
+   ],
+   "goles_esp": [
+    1.49,
+    1.52
+   ],
+   "signo": "2",
+   "doble": "12"
+  },
+  {
+   "n": 8,
+   "local": "Coventry",
+   "visitante": "Chelsea",
+   "cuando": "D 15:00",
+   "local_completo": "Coventry",
+   "visitante_completo": "Chelsea FC",
+   "liga": "premier",
+   "eq_local": "Coventry",
+   "eq_visitante": "Chelsea",
+   "prob": [
+    0.2587,
+    0.1898,
+    0.5515
+   ],
+   "goles_esp": [
+    1.56,
+    2.31
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 9,
+   "local": "Man. United",
+   "visitante": "Nottingham Forest",
+   "cuando": "D 17:30",
+   "local_completo": "Manchester United FC",
+   "visitante_completo": "Nottingham Forest Football Club",
+   "liga": "premier",
+   "eq_local": "Manchester United",
+   "eq_visitante": "Nottingham Forest",
+   "prob": [
+    0.3584,
+    0.2335,
+    0.4081
+   ],
+   "goles_esp": [
+    1.44,
+    1.55
+   ],
+   "signo": "2",
+   "doble": "12"
+  },
+  {
+   "n": 10,
+   "local": "Celtic",
+   "visitante": "Motherwell",
+   "cuando": "S 16:00",
+   "local_completo": "Celtic Glasgow FC",
+   "visitante_completo": "Motherwell",
+   "liga": "sco",
+   "eq_local": "Celtic",
+   "eq_visitante": "Motherwell",
+   "prob": [
+    0.7203,
+    0.1583,
+    0.1214
+   ],
+   "goles_esp": [
+    2.49,
+    0.93
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 11,
+   "local": "Dundee",
+   "visitante": "Saint Mirren FC",
+   "cuando": "S 16:00",
+   "local_completo": "Dundee United",
+   "visitante_completo": "Saint Mirren FC",
+   "liga": null,
+   "eq_local": null,
+   "eq_visitante": "St Mirren",
+   "prob": null,
+   "doble": null
+  },
+  {
+   "n": 12,
+   "local": "Falkirk FC",
+   "visitante": "Dundee",
+   "cuando": "S 16:00",
+   "local_completo": "Falkirk FC",
+   "visitante_completo": "Dundee United",
+   "liga": null,
+   "eq_local": "Falkirk",
+   "eq_visitante": null,
+   "prob": null,
+   "doble": null
+  },
+  {
+   "n": 13,
+   "local": "St Johnstone",
+   "visitante": "Aberdeen FC",
+   "cuando": "S 16:00",
+   "local_completo": "St Johnstone",
+   "visitante_completo": "Aberdeen FC",
+   "liga": "sco",
+   "eq_local": "St Johnstone",
+   "eq_visitante": "Aberdeen",
+   "prob": [
+    0.4687,
+    0.2078,
+    0.3235
+   ],
+   "goles_esp": [
+    1.97,
+    1.62
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 14,
+   "local": "Kilmarnock FC",
+   "visitante": "Glasgow Rangers",
+   "cuando": "S 18:45",
+   "local_completo": "Kilmarnock FC",
+   "visitante_completo": "Glasgow Rangers",
+   "liga": "sco",
+   "eq_local": "Kilmarnock",
+   "eq_visitante": "Rangers",
+   "prob": [
+    0.2246,
+    0.1897,
+    0.5857
+   ],
+   "goles_esp": [
+    1.36,
+    2.27
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 15,
+   "local": "Crystal Palace",
+   "visitante": "Arsenal",
+   "cuando": "D 20:00",
+   "local_completo": "Crystal Palace",
+   "visitante_completo": "Arsenal FC",
+   "liga": "premier",
+   "eq_local": "Crystal Palace",
+   "eq_visitante": "Arsenal",
+   "prob": [
+    0.1798,
+    0.1942,
+    0.6259
+   ],
+   "goles_esp": [
+    1.04,
+    2.12
+   ],
+   "signo": "2",
+   "pleno": {
+    "local": "1",
+    "visitante": "M",
+    "prob": 0.1306,
+    "cat_local": [
+     0.352,
+     0.368,
+     0.192,
+     0.089
+    ],
+    "cat_visitante": [
+     0.12,
+     0.255,
+     0.27,
+     0.355
+    ]
+   },
+   "doble": null
+  }
+ ],
+ "clave": "2026-32",
+ "temporada": 2026,
+ "generado": "2026-12-19 15:17",
+ "congelada": false
+}
