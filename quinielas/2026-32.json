@@ -13,9 +13,9 @@
    "eq_local": "Aston Villa",
    "eq_visitante": "Leeds",
    "prob": [
-    0.4485,
-    0.2407,
-    0.3109
+    0.4429,
+    0.2502,
+    0.307
    ],
    "goles_esp": [
     1.54,
@@ -35,9 +35,9 @@
    "eq_local": "Everton",
    "eq_visitante": "Sunderland",
    "prob": [
-    0.457,
-    0.2584,
-    0.2847
+    0.4508,
+    0.2683,
+    0.2809
    ],
    "goles_esp": [
     1.4,
@@ -57,9 +57,9 @@
    "eq_local": "Fulham",
    "eq_visitante": "Brighton",
    "prob": [
-    0.2575,
-    0.2838,
-    0.4587
+    0.2537,
+    0.2943,
+    0.452
    ],
    "goles_esp": [
     0.84,
@@ -79,9 +79,9 @@
    "eq_local": "Ipswich",
    "eq_visitante": "Brentford",
    "prob": [
-    0.1603,
-    0.194,
-    0.6457
+    0.1587,
+    0.2021,
+    0.6392
    ],
    "goles_esp": [
     0.93,
@@ -101,9 +101,9 @@
    "eq_local": "Tottenham",
    "eq_visitante": "Bournemouth",
    "prob": [
-    0.3995,
-    0.2723,
-    0.3282
+    0.3939,
+    0.2826,
+    0.3235
    ],
    "goles_esp": [
     1.22,
@@ -123,9 +123,9 @@
    "eq_local": "Hull",
    "eq_visitante": "Liverpool",
    "prob": [
-    0.4665,
-    0.2622,
-    0.2713
+    0.4601,
+    0.2723,
+    0.2676
    ],
    "goles_esp": [
     1.38,
@@ -145,9 +145,9 @@
    "eq_local": "Newcastle United",
    "eq_visitante": "Manchester City",
    "prob": [
-    0.378,
-    0.2331,
-    0.3889
+    0.3734,
+    0.2424,
+    0.3842
    ],
    "goles_esp": [
     1.49,
@@ -167,9 +167,9 @@
    "eq_local": "Coventry",
    "eq_visitante": "Chelsea",
    "prob": [
-    0.2587,
-    0.1898,
-    0.5515
+    0.2561,
+    0.1978,
+    0.5461
    ],
    "goles_esp": [
     1.56,
@@ -189,9 +189,9 @@
    "eq_local": "Manchester United",
    "eq_visitante": "Nottingham Forest",
    "prob": [
-    0.3584,
-    0.2335,
-    0.4081
+    0.3541,
+    0.2428,
+    0.4031
    ],
    "goles_esp": [
     1.44,
@@ -211,13 +211,13 @@
    "eq_local": "Celtic",
    "eq_visitante": "Motherwell",
    "prob": [
-    0.7203,
-    0.1583,
-    0.1214
+    0.6807,
+    0.1798,
+    0.1395
    ],
    "goles_esp": [
-    2.49,
-    0.93
+    2.34,
+    0.96
    ],
    "signo": "1",
    "doble": null
@@ -259,13 +259,13 @@
    "eq_local": "St Johnstone",
    "eq_visitante": "Aberdeen",
    "prob": [
-    0.4687,
-    0.2078,
-    0.3235
+    0.475,
+    0.2141,
+    0.3109
    ],
    "goles_esp": [
-    1.97,
-    1.62
+    2.02,
+    1.61
    ],
    "signo": "1",
    "doble": null
@@ -281,13 +281,13 @@
    "eq_local": "Kilmarnock",
    "eq_visitante": "Rangers",
    "prob": [
-    0.2246,
-    0.1897,
-    0.5857
+    0.2138,
+    0.2008,
+    0.5854
    ],
    "goles_esp": [
-    1.36,
-    2.27
+    1.28,
+    2.21
    ],
    "signo": "2",
    "doble": null
@@ -303,9 +303,9 @@
    "eq_local": "Crystal Palace",
    "eq_visitante": "Arsenal",
    "prob": [
-    0.1798,
-    0.1942,
-    0.6259
+    0.178,
+    0.2024,
+    0.6196
    ],
    "goles_esp": [
     1.04,
@@ -334,6 +334,6 @@
  ],
  "clave": "2026-32",
  "temporada": 2026,
- "generado": "2026-12-19 15:17",
+ "generado": "2026-12-20 13:49",
  "congelada": false
 }
