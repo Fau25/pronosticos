@@ -1,33 +1,33 @@
 {
- "k_empate": 0.95,
+ "k_empate": 1.0,
  "desde": "2025-08-01",
  "por_liga": {
   "laliga": {
-   "n": 505,
-   "acierto": 0.5208,
-   "con_doble": 0.7525,
-   "pleno": 0.1584,
+   "n": 515,
+   "acierto": 0.5204,
+   "con_doble": 0.7495,
+   "pleno": 0.1612,
    "de_14": 7.3
   },
   "es2": {
-   "n": 610,
-   "acierto": 0.4541,
-   "con_doble": 0.7492,
-   "pleno": 0.1164,
+   "n": 621,
+   "acierto": 0.4573,
+   "con_doble": 0.7585,
+   "pleno": 0.1159,
    "de_14": 6.4
   },
   "esf": {
-   "n": 323,
-   "acierto": 0.6161,
-   "con_doble": 0.8421,
-   "pleno": 0.1858,
+   "n": 329,
+   "acierto": 0.614,
+   "con_doble": 0.8389,
+   "pleno": 0.1824,
    "de_14": 8.6
   }
  },
- "generado": "2026-12-12 23:41",
- "n": 1438,
- "acierto": 0.5139,
- "con_doble": 0.7712,
- "pleno": 0.1467,
+ "generado": "2026-12-20 02:06",
+ "n": 1465,
+ "acierto": 0.5147,
+ "con_doble": 0.7734,
+ "pleno": 0.1468,
  "de_14": 7.2
 }
