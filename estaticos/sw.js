@@ -8,7 +8,7 @@ const VERSION = 'pronosticos-__VERSION__';
 const APP = 'app-' + VERSION;
 const DATOS = 'pron-datos';
 const BASE = ['./', './manifest.webmanifest', './icono-192.png', './icono-512.png', './apple-touch-icon.png',
-              './sora-400.woff2', './sora-500.woff2', './sora-600.woff2', './sora-700.woff2'];
+              './inter-tight-300.woff2', './inter-tight-400.woff2', './inter-tight-500.woff2', './inter-tight-600.woff2', './inter-tight-600.woff2'];
 const ESPERA = 500;   // ms que se espera a la red si ya hay copia guardada
 
 self.addEventListener('install', e => {
