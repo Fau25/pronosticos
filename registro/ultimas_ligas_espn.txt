@@ -1,13 +1,11 @@
-  [espn] 26 partidos leídos (0 errores)
+  [espn] 12 partidos leídos (0 errores)
   [espn] bundesliga: 72 en la base, 72 jugados, 72 con córners
   [espn] laliga: 84 en la base, 84 jugados, 84 con córners
   [espn] ligue1: 63 en la base, 63 jugados, 63 con córners
-  [espn] premier: 97 en la base, 90 jugados, 90 con córners
+  [espn] premier: 100 en la base, 90 jugados, 90 con córners
   [espn] seriea: 90 en la base, 90 jugados, 90 con córners
    2026-12-21T20:00 Athletic Club 2-1 Real Betis · córners 8 · amarillas 4 · tiros 29
    2026-12-21T20:00 Chelsea 0-2 Aston Villa · córners 8 · amarillas 6 · tiros 27
    2026-12-20T20:00 None 0-3 Real Madrid · córners 10 · amarillas 5 · tiros 28
    2026-12-20T19:45 Atalanta 2-2 Napoli · córners 8 · amarillas 1 · tiros 29
    2026-12-20T18:30 Schalke 04 2-1 Borussia M.Gladbach · córners 14 · amarillas 4 · tiros 34
-  [espn] equipos sin emparejar: Deportivo
-  AVISO: ESPN: equipos sin emparejar con Understat (Deportivo)
