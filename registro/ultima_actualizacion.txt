@@ -1,4 +1,4 @@
-Actualización 2026-12-26 13:37  ligas: laliga, premier, bundesliga, ligue1, seriea
+Actualización 2026-12-26 18:09  ligas: laliga, premier, bundesliga, ligue1, seriea
 
 1) football-data.co.uk
   [football-data] laliga 2627: 172 partidos
