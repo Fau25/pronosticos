@@ -1,0 +1,357 @@
+{
+ "jornada": 33,
+ "cierre": "2027-01-02T14:00:00+01:00",
+ "partidos": [
+  {
+   "n": 1,
+   "local": "Rayo",
+   "visitante": "At. Madrid",
+   "cuando": "S 14:00",
+   "local_completo": "Rayo Vallecano",
+   "visitante_completo": "Club Atlético de Madrid",
+   "liga": "laliga",
+   "eq_local": "Rayo Vallecano",
+   "eq_visitante": "Atletico Madrid",
+   "prob": [
+    0.2913,
+    0.2171,
+    0.4916
+   ],
+   "goles_esp": [
+    1.49,
+    1.99
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 2,
+   "local": "Levante",
+   "visitante": "Valencia",
+   "cuando": "S 16:15",
+   "local_completo": "Levante Unión Deportiva",
+   "visitante_completo": "Valencia C.F.",
+   "liga": "laliga",
+   "eq_local": "Levante",
+   "eq_visitante": "Valencia",
+   "prob": [
+    0.4006,
+    0.2457,
+    0.3537
+   ],
+   "goles_esp": [
+    1.52,
+    1.41
+   ],
+   "signo": "1",
+   "doble": "12"
+  },
+  {
+   "n": 3,
+   "local": "R. Sociedad",
+   "visitante": "Osasuna",
+   "cuando": "S 18:30",
+   "local_completo": "Real Sociedad",
+   "visitante_completo": "C.At. de Osasuna",
+   "liga": "laliga",
+   "eq_local": "Real Sociedad",
+   "eq_visitante": "Osasuna",
+   "prob": [
+    0.5319,
+    0.2104,
+    0.2577
+   ],
+   "goles_esp": [
+    2.09,
+    1.41
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 4,
+   "local": "Villarreal",
+   "visitante": "Sevilla",
+   "cuando": "D 14:00",
+   "local_completo": "Villarreal C.F.",
+   "visitante_completo": "Sevilla F.C.",
+   "liga": "laliga",
+   "eq_local": "Villarreal",
+   "eq_visitante": "Sevilla",
+   "prob": [
+    0.4977,
+    0.2228,
+    0.2795
+   ],
+   "goles_esp": [
+    1.91,
+    1.38
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 5,
+   "local": "Real Madrid",
+   "visitante": "Getafe",
+   "cuando": "D 16:15",
+   "local_completo": "Real Madrid C.F.",
+   "visitante_completo": "Getafe C.F.",
+   "liga": "laliga",
+   "eq_local": "Real Madrid",
+   "eq_visitante": "Getafe",
+   "prob": [
+    0.8338,
+    0.1215,
+    0.0448
+   ],
+   "goles_esp": [
+    2.6,
+    0.45
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 6,
+   "local": "Málaga",
+   "visitante": "Elche",
+   "cuando": "D 18:30",
+   "local_completo": "Málaga C.F.",
+   "visitante_completo": "Elche C.F.",
+   "liga": "laliga",
+   "eq_local": "Malaga",
+   "eq_visitante": "Elche",
+   "prob": [
+    0.2998,
+    0.2296,
+    0.4706
+   ],
+   "goles_esp": [
+    1.4,
+    1.8
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 7,
+   "local": "R. Santander",
+   "visitante": "Athletic",
+   "cuando": "D 18:30",
+   "local_completo": "Real Racing Club Santander",
+   "visitante_completo": "Athletic Club Bilbao",
+   "liga": "laliga",
+   "eq_local": "Racing Santander",
+   "eq_visitante": "Athletic Club",
+   "prob": [
+    0.2782,
+    0.2138,
+    0.508
+   ],
+   "goles_esp": [
+    1.47,
+    2.04
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 8,
+   "local": "Celta",
+   "visitante": "Deportivo",
+   "cuando": "D 21:00",
+   "local_completo": "R.C. Celta de Vigo",
+   "visitante_completo": "Real Club Deportivo de la Coruña",
+   "liga": "laliga",
+   "eq_local": "Celta Vigo",
+   "eq_visitante": "Deportivo La Coruna",
+   "prob": [
+    0.4567,
+    0.2602,
+    0.2831
+   ],
+   "goles_esp": [
+    1.47,
+    1.1
+   ],
+   "signo": "1",
+   "doble": "12"
+  },
+  {
+   "n": 9,
+   "local": "Betis",
+   "visitante": "Alavés",
+   "cuando": "L 21:00",
+   "local_completo": "Real Betis Balompié",
+   "visitante_completo": "Deportivo Alavés",
+   "liga": "laliga",
+   "eq_local": "Real Betis",
+   "eq_visitante": "Alaves",
+   "prob": [
+    0.5075,
+    0.2125,
+    0.28
+   ],
+   "goles_esp": [
+    2.06,
+    1.5
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 10,
+   "local": "Girona",
+   "visitante": "Sabadell",
+   "cuando": "D 17:00",
+   "local_completo": "Girona F.C.",
+   "visitante_completo": "C.D. Sabadell",
+   "liga": "es2",
+   "eq_local": "Girona",
+   "eq_visitante": "CD Sabadell",
+   "prob": [
+    0.481,
+    0.2952,
+    0.2238
+   ],
+   "goles_esp": [
+    1.25,
+    0.75
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 11,
+   "local": "Valladolid",
+   "visitante": "Burgos",
+   "cuando": "D 17:00",
+   "local_completo": "R. Valladolid D.",
+   "visitante_completo": "Real Burgos C.F.",
+   "liga": "es2",
+   "eq_local": "Real Valladolid",
+   "eq_visitante": "Burgos",
+   "prob": [
+    0.4706,
+    0.2439,
+    0.2855
+   ],
+   "goles_esp": [
+    1.64,
+    1.22
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 12,
+   "local": "Granada",
+   "visitante": "Almería",
+   "cuando": "D 17:00",
+   "local_completo": "Granada C.F.",
+   "visitante_completo": "U.D. Almería",
+   "liga": "es2",
+   "eq_local": "Granada",
+   "eq_visitante": "Almería",
+   "prob": [
+    0.4269,
+    0.2627,
+    0.3104
+   ],
+   "goles_esp": [
+    1.41,
+    1.17
+   ],
+   "signo": "1",
+   "doble": "12"
+  },
+  {
+   "n": 13,
+   "local": "Las Palmas",
+   "visitante": "Tenerife",
+   "cuando": "D 17:00",
+   "local_completo": "U.D. Las Palmas",
+   "visitante_completo": "C.D. Tenerife",
+   "liga": "es2",
+   "eq_local": "Las Palmas",
+   "eq_visitante": "Tenerife",
+   "prob": [
+    0.4813,
+    0.264,
+    0.2546
+   ],
+   "goles_esp": [
+    1.46,
+    0.99
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 14,
+   "local": "Real Oviedo",
+   "visitante": "Castellón",
+   "cuando": "D 17:00",
+   "local_completo": "Real Oviedo C.F.",
+   "visitante_completo": "C.D. Castellón",
+   "liga": "es2",
+   "eq_local": "Real Oviedo",
+   "eq_visitante": "Castellón",
+   "prob": [
+    0.1964,
+    0.2691,
+    0.5345
+   ],
+   "goles_esp": [
+    0.76,
+    1.44
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 15,
+   "local": "Espanyol",
+   "visitante": "Barcelona",
+   "cuando": "S 21:00",
+   "local_completo": "R.C.D. Espanyol",
+   "visitante_completo": "Fútbol Club Barcelona",
+   "liga": "laliga",
+   "eq_local": "Espanyol",
+   "eq_visitante": "Barcelona",
+   "prob": [
+    0.1742,
+    0.1943,
+    0.6315
+   ],
+   "goles_esp": [
+    1.09,
+    2.23
+   ],
+   "signo": "2",
+   "pleno": {
+    "local": "1",
+    "visitante": "M",
+    "prob": 0.1412,
+    "cat_local": [
+     0.337,
+     0.367,
+     0.2,
+     0.097
+    ],
+    "cat_visitante": [
+     0.108,
+     0.24,
+     0.267,
+     0.385
+    ]
+   },
+   "doble": null
+  }
+ ],
+ "clave": "2026-33",
+ "temporada": 2026,
+ "generado": "2026-12-26 14:16",
+ "congelada": false
+}
