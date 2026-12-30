@@ -2,10 +2,10 @@
   [espn] bundesliga: 72 en la base, 72 jugados, 72 con córners
   [espn] laliga: 84 en la base, 84 jugados, 84 con córners
   [espn] ligue1: 63 en la base, 63 jugados, 63 con córners
-  [espn] premier: 111 en la base, 103 jugados, 103 con córners
+  [espn] premier: 111 en la base, 109 jugados, 109 con córners
   [espn] seriea: 90 en la base, 90 jugados, 90 con córners
-   2026-12-29T20:15 Everton 0-0 Manchester City · córners 8 · amarillas 2 · tiros 20
-   2026-12-29T19:30 Hull 0-5 Leeds · córners 9 · amarillas 3 · tiros 17
-   2026-12-29T19:30 Tottenham 1-1 Brighton · córners 7 · amarillas 8 · tiros 26
-   2026-12-27T19:00 Crystal Palace 1-1 Arsenal · córners 10 · amarillas 5 · tiros 15
-   2026-12-27T16:30 Manchester United 2-0 Nottingham Forest · córners 9 · amarillas 4 · tiros 29
+   2026-12-30T20:15 Ipswich 0-4 Chelsea · córners 9 · amarillas 4 · tiros 26
+   2026-12-30T19:30 Coventry 1-3 Brentford · córners 11 · amarillas 3 · tiros 31
+   2026-12-30T19:30 Crystal Palace 0-2 Bournemouth · córners 10 · amarillas 6 · tiros 28
+   2026-12-30T19:30 Fulham 1-2 Arsenal · córners 6 · amarillas 2 · tiros 23
+   2026-12-30T19:30 Manchester United 2-0 Sunderland · córners 6 · amarillas 7 · tiros 15
