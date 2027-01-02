@@ -3,11 +3,11 @@
   [espn] laliga: 94 en la base, 84 jugados, 84 con córners
   [espn] ligue1: 72 en la base, 63 jugados, 63 con córners
   [espn] premier: 120 en la base, 111 jugados, 111 con córners
-  [espn] seriea: 100 en la base, 90 jugados, 90 con córners
+  [espn] seriea: 100 en la base, 91 jugados, 91 con córners
+   2027-01-02T11:30 Cagliari 2-1 Genoa · córners 6 · amarillas 3 · tiros 25
    2027-01-01T20:00 Leeds 3-1 Everton · córners 10 · amarillas 4 · tiros 23
    2026-12-30T20:15 Aston Villa 2-5 Liverpool · córners 14 · amarillas 4 · tiros 40
    2026-12-30T20:15 Ipswich 0-4 Chelsea · córners 9 · amarillas 4 · tiros 26
    2026-12-30T19:30 Coventry 1-3 Brentford · córners 11 · amarillas 3 · tiros 31
-   2026-12-30T19:30 Crystal Palace 0-2 Bournemouth · córners 10 · amarillas 6 · tiros 28
   [espn] equipos sin emparejar: Deportivo
   AVISO: ESPN: equipos sin emparejar con Understat (Deportivo)

@@ -1,0 +1,345 @@
+{
+ "jornada": 34,
+ "cierre": "2027-01-05T20:30:00+01:00",
+ "partidos": [
+  {
+   "n": 1,
+   "local": "Antequera",
+   "visitante": "R. Sociedad",
+   "cuando": "X 16:30",
+   "local_completo": "Antequera",
+   "visitante_completo": "Real Sociedad",
+   "liga": null,
+   "eq_local": null,
+   "eq_visitante": "Real Sociedad",
+   "prob": null,
+   "doble": null
+  },
+  {
+   "n": 2,
+   "local": "Athletic",
+   "visitante": "Deportivo",
+   "cuando": "X 18:45",
+   "local_completo": "Athletic Club Bilbao",
+   "visitante_completo": "Real Club Deportivo de la Coruña",
+   "liga": "laliga",
+   "eq_local": "Athletic Club",
+   "eq_visitante": "Deportivo La Coruna",
+   "prob": [
+    0.6459,
+    0.1946,
+    0.1595
+   ],
+   "goles_esp": [
+    2.18,
+    0.99
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 3,
+   "local": "Europa Fc",
+   "visitante": "Real Madrid",
+   "cuando": "X 21:00",
+   "local_completo": "Europa Fc",
+   "visitante_completo": "Real Madrid C.F.",
+   "liga": null,
+   "eq_local": null,
+   "eq_visitante": "Real Madrid",
+   "prob": null,
+   "doble": null
+  },
+  {
+   "n": 4,
+   "local": "Castellón",
+   "visitante": "Betis",
+   "cuando": "J 19:00",
+   "local_completo": "C.D. Castellón",
+   "visitante_completo": "Real Betis Balompié",
+   "liga": "eu",
+   "eq_local": "Castellón",
+   "eq_visitante": "Real Betis",
+   "prob": [
+    0.5725,
+    0.232,
+    0.1956
+   ],
+   "liga_local": "es2",
+   "liga_visitante": "laliga",
+   "goles_esp": [
+    1.78,
+    0.93
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 5,
+   "local": "Tenerife",
+   "visitante": "Sevilla",
+   "cuando": "J 20:00",
+   "local_completo": "C.D. Tenerife",
+   "visitante_completo": "Sevilla F.C.",
+   "liga": "eu",
+   "eq_local": "Tenerife",
+   "eq_visitante": "Sevilla",
+   "prob": [
+    0.227,
+    0.2485,
+    0.5245
+   ],
+   "liga_local": "es2",
+   "liga_visitante": "laliga",
+   "goles_esp": [
+    0.97,
+    1.62
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 6,
+   "local": "Sporting Gijón",
+   "visitante": "Barcelona",
+   "cuando": "J 21:00",
+   "local_completo": "Real Sporting de Gijón",
+   "visitante_completo": "Fútbol Club Barcelona",
+   "liga": "eu",
+   "eq_local": "Sporting Gijón",
+   "eq_visitante": "Barcelona",
+   "prob": [
+    0.1013,
+    0.149,
+    0.7497
+   ],
+   "liga_local": "es2",
+   "liga_visitante": "laliga",
+   "goles_esp": [
+    0.89,
+    2.67
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 7,
+   "local": "Valencia",
+   "visitante": "Alavés",
+   "cuando": "J 21:00",
+   "local_completo": "Valencia C.F.",
+   "visitante_completo": "Deportivo Alavés",
+   "liga": "laliga",
+   "eq_local": "Valencia",
+   "eq_visitante": "Alaves",
+   "prob": [
+    0.389,
+    0.2425,
+    0.3685
+   ],
+   "goles_esp": [
+    1.53,
+    1.48
+   ],
+   "signo": "1",
+   "doble": "12"
+  },
+  {
+   "n": 8,
+   "local": "Nottingham Forest",
+   "visitante": "Hull City AFC",
+   "cuando": "M 20:30",
+   "local_completo": "Nottingham Forest Football Club",
+   "visitante_completo": "Hull City AFC",
+   "liga": "premier",
+   "eq_local": "Nottingham Forest",
+   "eq_visitante": "Hull",
+   "prob": [
+    0.45,
+    0.255,
+    0.2949
+   ],
+   "goles_esp": [
+    1.51,
+    1.17
+   ],
+   "signo": "1",
+   "doble": "12"
+  },
+  {
+   "n": 9,
+   "local": "Everton FC",
+   "visitante": "Aston Villa FC",
+   "cuando": "M 20:30",
+   "local_completo": "Everton FC",
+   "visitante_completo": "Aston Villa FC",
+   "liga": "premier",
+   "eq_local": "Everton",
+   "eq_visitante": "Aston Villa",
+   "prob": [
+    0.2787,
+    0.2272,
+    0.4941
+   ],
+   "goles_esp": [
+    1.34,
+    1.85
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 10,
+   "local": "Arsenal",
+   "visitante": "Brentford",
+   "cuando": "M 20:30",
+   "local_completo": "Arsenal FC",
+   "visitante_completo": "Brentford",
+   "liga": "premier",
+   "eq_local": "Arsenal",
+   "eq_visitante": "Brentford",
+   "prob": [
+    0.4772,
+    0.2509,
+    0.2719
+   ],
+   "goles_esp": [
+    1.57,
+    1.12
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 11,
+   "local": "Brighton",
+   "visitante": "Bournemouth",
+   "cuando": "M 20:30",
+   "local_completo": "Brighton & Hove Albion Football Club",
+   "visitante_completo": "Bournemouth",
+   "liga": "premier",
+   "eq_local": "Brighton",
+   "eq_visitante": "Bournemouth",
+   "prob": [
+    0.5667,
+    0.2505,
+    0.1828
+   ],
+   "goles_esp": [
+    1.59,
+    0.78
+   ],
+   "signo": "1",
+   "doble": null
+  },
+  {
+   "n": 12,
+   "local": "Sunderland AFC",
+   "visitante": "Liverpool",
+   "cuando": "M 21:15",
+   "local_completo": "Sunderland AFC",
+   "visitante_completo": "Liverpool FC",
+   "liga": "premier",
+   "eq_local": "Sunderland",
+   "eq_visitante": "Liverpool",
+   "prob": [
+    0.2561,
+    0.2508,
+    0.4931
+   ],
+   "goles_esp": [
+    1.07,
+    1.58
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 13,
+   "local": "Crystal Palace",
+   "visitante": "Chelsea",
+   "cuando": "X 20:30",
+   "local_completo": "Crystal Palace",
+   "visitante_completo": "Chelsea FC",
+   "liga": "premier",
+   "eq_local": "Crystal Palace",
+   "eq_visitante": "Chelsea",
+   "prob": [
+    0.2543,
+    0.1968,
+    0.5489
+   ],
+   "goles_esp": [
+    1.56,
+    2.33
+   ],
+   "signo": "2",
+   "doble": null
+  },
+  {
+   "n": 14,
+   "local": "Fulham",
+   "visitante": "Tottenham",
+   "cuando": "X 20:30",
+   "local_completo": "Fulham FC",
+   "visitante_completo": "Tottenham Hotspur FC",
+   "liga": "premier",
+   "eq_local": "Fulham",
+   "eq_visitante": "Tottenham",
+   "prob": [
+    0.2687,
+    0.2892,
+    0.4421
+   ],
+   "goles_esp": [
+    0.91,
+    1.25
+   ],
+   "signo": "2",
+   "doble": "2X"
+  },
+  {
+   "n": 15,
+   "local": "Rayo Maj.",
+   "visitante": "At. Madrid",
+   "cuando": "M 21:00",
+   "local_completo": "Rayo Majadahonda",
+   "visitante_completo": "Club Atlético de Madrid",
+   "liga": "laliga",
+   "eq_local": "Rayo Vallecano",
+   "eq_visitante": "Atletico Madrid",
+   "prob": [
+    0.2913,
+    0.2171,
+    0.4916
+   ],
+   "goles_esp": [
+    1.49,
+    1.99
+   ],
+   "signo": "2",
+   "pleno": {
+    "local": "1",
+    "visitante": "M",
+    "prob": 0.1071,
+    "cat_local": [
+     0.224,
+     0.335,
+     0.251,
+     0.19
+    ],
+    "cat_visitante": [
+     0.137,
+     0.273,
+     0.271,
+     0.319
+    ]
+   },
+   "doble": null
+  }
+ ],
+ "clave": "2026-34",
+ "temporada": 2026,
+ "generado": "2027-01-02 15:02",
+ "congelada": false
+}
