@@ -1,6 +1,6 @@
-  [espn] 48 partidos leídos (0 errores)
+  [espn] 49 partidos leídos (0 errores)
   [espn] bundesliga: 72 en la base, 72 jugados, 72 con córners
-  [espn] laliga: 93 en la base, 84 jugados, 84 con córners
+  [espn] laliga: 94 en la base, 84 jugados, 84 con córners
   [espn] ligue1: 72 en la base, 63 jugados, 63 con córners
   [espn] premier: 120 en la base, 111 jugados, 111 con córners
   [espn] seriea: 100 en la base, 90 jugados, 90 con córners
